@@ -18,6 +18,7 @@ The primary goals of this attack are often one of the following:
 * [HydraBus](https://hydrabus.com/shop/)
 * [ChipWhisperer-Pro](https://rtfm.newae.com/Capture/ChipWhisperer-Pro/)
 * [ChipWhisperer-Husky](https://rtfm.newae.com/Capture/ChipWhisperer-Husky/)
+* [Faulty Cat](https://electroniccats.com/store/faulty-cat/) [FW](https://github.com/ElectronicCats/faultycat-firmware)
 
 **Voltage Glitching with Crowbars**:
 
@@ -61,6 +62,7 @@ Electromagnetic Fault Injection is an advanced technique used in hardware securi
 * [findus](https://pypi.org/project/findus/) - Library to perform fault injection attacks with the PicoGlitcher, Chipwhisperer Husky or Chipwhisperer Pro
 * [emfindus](https://pypi.org/project/emfindus/) - Add-on library to findus to perform electromagnetic fault injection (emfi) attacks with the ChipSHOUTER
 * [Dirt cheap Electromagnetic Fault Injection](https://pedro-javierf.github.io/devblog/dirtcheapemfaultinjection/)
+* [Faulty Cat](https://github.com/ElectronicCats/faultycat) - Open-source, low-cost EMFI tool adapted from ChipSHOUTER PicoEMP, with crowbar voltage glitching on the same board
 
 **Challenges**:
 
